@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+.vs/
+.idea/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+*.db
+*.log
+
+backend/XYZEvents.Api/appsettings.Development.json
