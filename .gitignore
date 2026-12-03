@@ -11,5 +11,7 @@
 *.suo
 *.db
 *.log
-
+**/appsettings.Development.json
+**/publish/
+**/publish.zip
 backend/XYZEvents.Api/appsettings.Development.json
